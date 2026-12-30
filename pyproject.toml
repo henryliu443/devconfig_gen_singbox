@@ -11,7 +11,7 @@ authors = [
 description = "Provider-based developer configuration generation engine and CLI"
 readme = "README.md"
 requires-python = ">=3.8"
-license = "Apache-2.0"
+license = {file = "LICENSE"}
 keywords = ["configuration", "json", "yaml", "code-generation", "cli"]
 classifiers = [
     "Programming Language :: Python :: 3",

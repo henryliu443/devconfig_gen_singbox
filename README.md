@@ -4,7 +4,7 @@
 > **构建在 `DevConfig-Gen` 之上的 sing-box 领域实现（child / fork）。**
 
 [![Version](https://img.shields.io/badge/version-2.1.8-blue.svg)](CHANGELOG.md)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-blue)](LICENSE)
 ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)
 ![Tests](https://img.shields.io/badge/tests-136%20passing-brightgreen.svg)
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS-lightgrey.svg)
@@ -358,4 +358,7 @@ remote 合入本仓库；不得分叉或改写中立核心。
 
 ## 许可证 / License
 
-Apache-2.0。详见 [`LICENSE`](LICENSE)。
+
+sing-box Provider、集成代码及项目文档中有权授权的原创部分采用 **MIT + No Capture License（MITNC-1.1）**，识别符为 `LicenseRef-MITNC-1.1`。该许可证提供 MIT 式授权，并对符合特定行为条件的排除方作出限制。完整权利和义务以 [LICENSE](LICENSE) 原文为准。版本来自 [MITNC-1.1 官方归档](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
+
+第三方代码和素材继续遵循其原有许可证与权利声明。此前按 Apache-2.0 发布的版本仍适用当时的许可，原文见 [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)。
